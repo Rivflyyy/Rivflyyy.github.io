@@ -37,7 +37,6 @@ redirect_from:
     <li><span class="news-date"><em>2026.06</em></span> <strong>KFC-KWS</strong> was accepted as an <em>Oral</em> presentation at <em>Interspeech 2026</em>. This work studies user-defined keyword spotting with CTC-guided keyframe fusion.</li>
     <li><span class="news-date"><em>2026.01</em></span> <strong>Spectral Logit Sculpting</strong> was accepted to <em>IEEE ICASSP 2026</em>. The paper explores inference-time optimization for controlled text generation.</li>
     <li><span class="news-date"><em>2025.08</em></span> <strong>NC-KWS</strong> was accepted to <em>NCMMSC 2025</em>, bringing neural-collapse-inspired ideas to few-shot class-incremental keyword spotting.</li>
-    <li><span class="news-date"><em>2025.05</em></span> <strong>MRIE</strong> was accepted to <em>IEEE Access</em>. This work investigates two-stage multimodal learning for rainfall intensity estimation.</li>
   </ul>
 </div>
 
@@ -145,22 +144,6 @@ redirect_from:
         <br>
         <b><i class="venue">ICASSP 2026</i></b>
         <a href="https://arxiv.org/pdf/2509.25204" target="_blank" rel="noopener"><em>[arXiv]</em></a>
-      </div>
-    </div>
-  </div>
-
-  <div class="publication-card">
-    <div class="card-row">
-      <div class="pub-media-rotator" data-interval="4000">
-        <img src="images/publications/mrie-pipeline.png" alt="MRIE multimodal rainfall estimation pipeline">
-      </div>
-      <div>
-        <strong>MRIE: Enhanced Rainfall Intensity Estimation with Two-Stage Multimodal Deep Learning</strong><br>
-        <i><strong>Jin Li</strong>, Wentao Hu, Zhigang Zhou.</i><br>
-        A two-stage multimodal framework that integrates environmental sensor data and audio to improve rainfall intensity estimation through cross-modal guidance and feature aggregation.
-        <br>
-        <b><i class="venue">IEEE Access 2025</i></b>
-        <a href="https://doi.org/10.1109/access.2025.3571440" target="_blank" rel="noopener"><em>[doi]</em></a>
       </div>
     </div>
   </div>
