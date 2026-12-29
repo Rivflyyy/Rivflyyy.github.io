@@ -56,6 +56,14 @@ redirect_from:
 <h2 id="experience">Research & Internship Experience</h2>
 <div class="experience-container">
   <div class="experience-card">
+    <img src="images/renxing_slogan.jpg" alt="Renxing Technology" class="experience-logo">
+    <div class="experience-info">
+      <strong>Renxing Technology</strong><br>
+      <em>Algorithm Intern · Nov 2025 - Present</em><br>
+      Research on diffusion models and efficient inference.
+    </div>
+  </div>
+  <div class="experience-card">
     <img src="images/bjy_slogan.jpeg" alt="Zhejiang University Binjiang Institute" class="experience-logo">
     <div class="experience-info">
       <strong>Zhejiang University Binjiang Institute</strong><br>
